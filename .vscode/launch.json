@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run My Face Program",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "C:\\Users\\Admin\\Documents\\GitHub\\ccc101\\yourfacelooksfamilliar.c\\yourface.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "C:\\Users\\Admin\\Documents\\GitHub\\ccc101\\yourfacelooksfamilliar.c",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb"
+        }
+    ]
+}
