@@ -1,15 +1,15 @@
 #include "stdio.h"
 
 void main() {
-    int zoe;
-    int dumaog;
+    int kian;
+    int mata;
     printf("input a number: ");
-    scanf("%d", &zoe);
-    dumaog = zoe;
+    scanf("%d", &kian);
+    mata = kian;
     
     if(zoe%2==0){
-    printf("the number %d is even", dumaog);
+    printf("the number %d is even", mata);
     }else{
-    printf("the number %d is odd", dumaog);
+    printf("the number %d is odd", mata);
     }
 }
