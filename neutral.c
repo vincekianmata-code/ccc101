@@ -1,17 +1,17 @@
 #include "stdio.h"
 
 void main() {
-    int zoe;
-    float dumaog;
+    int kian;
+    float mata;
 
     printf("Enter two numbers: (int float) ");
-    scanf("%i %f" , &zoe, &dumaog);
+    scanf("%i %f" , &kian, &dmata);
 
-    if (zoe == 0)  printf("%i is neutral.\n", zoe);
-    else if (zoe < 0) printf("%i is negative.\n", zoe);
-    else printf("%i is positive.\n", zoe);
+    if (kian == 0)  printf("%i is neutral.\n", kian);
+    else if (kian < 0) printf("%i is negative.\n", kian);
+    else printf("%i is positive.\n", kian);
 
-        if (dumaog == 0)   printf("%f is neutral.\n", dumaog);
-    else if (dumaog < 0) printf("%f is negative.\n", dumaog);
-    else printf("%f is positive.\n", dumaog);
+        if (mata == 0)   printf("%f is neutral.\n", mata);
+    else if (mata < 0) printf("%f is negative.\n", mata);
+    else printf("%f is positive.\n", mata);
 }
