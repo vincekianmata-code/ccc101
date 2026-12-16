@@ -12,8 +12,10 @@ int main() {
     printf("Enter two numbers: ");
     scanf("%d %d", &x, &y);
 
+    // Show values before swapping
     printf("Before: x=%d y=%d\n", x, y);
 
+    // Pass memory addresses of x and y so swap modifies them directly
     swap(&x, &y);
 
     // Show updated values and print the memory address of x
