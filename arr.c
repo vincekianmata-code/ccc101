@@ -11,23 +11,23 @@ void main(){
 
     
 }
-int maximum(int Zoe[]){
-    int max = Zoe[0];
+int maximum(int Kian[]){
+    int max = Kian[0];
 
     for(int i = 0; i < 10; i++){
-        if(Zoe[i] > max)
-           max = Zoe[i];
+        if(Kian[i] > max)
+           max = Kian[i];
     }
 
     return max;
 }
 
-int minimum(int Dumaog[]){
-    int min = Dumaog[0];
+int minimum(int Mata[]){
+    int min = Mata[0];
 
     for(int i = 0; i < 10; i++){
-        if(Dumaog[i] < min)
-           min = Dumaog[i];
+        if(Mata[i] < min)
+           min = Mata[i];
     }
 
     return min;
