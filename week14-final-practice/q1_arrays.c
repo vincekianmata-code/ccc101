@@ -1,3 +1,6 @@
+// Name: Vince Kian M. Mata
+// Section: B182
+
 #include <stdio.h>
 
 #define SIZE 6
